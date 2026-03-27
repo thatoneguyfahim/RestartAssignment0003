@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "ChatPro",
+    "companyName": "TechSoft",
+    "id": 1,
+    "description": "A fast and secure messaging app.",
+    "size": 25,
+    "reviews": 1200,
+    "ratingAvg": 4.5,
+    "downloads": 500000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 520 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "FitTrack",
+    "companyName": "HealthCorp",
+    "id": 2,
+    "description": "Track your fitness and daily activities.",
+    "size": 30,
+    "reviews": 980,
+    "ratingAvg": 4.2,
+    "downloads": 300000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 70 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 350 },
+      { "name": "5 star", "count": 400 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Foodie",
+    "companyName": "Delish Ltd",
+    "id": 3,
+    "description": "Order food from your favorite restaurants.",
+    "size": 40,
+    "reviews": 1500,
+    "ratingAvg": 4.6,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 650 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "TravelGo",
+    "companyName": "Wander Inc",
+    "id": 4,
+    "description": "Book flights and hotels easily.",
+    "size": 50,
+    "reviews": 870,
+    "ratingAvg": 4.1,
+    "downloads": 250000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 140 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 340 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "NoteMaster",
+    "companyName": "Productive Apps",
+    "id": 5,
+    "description": "Organize your notes efficiently.",
+    "size": 15,
+    "reviews": 600,
+    "ratingAvg": 4.3,
+    "downloads": 200000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 100 },
+      { "name": "4 star", "count": 200 },
+      { "name": "5 star", "count": 240 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "WeatherNow",
+    "companyName": "SkyTech",
+    "id": 6,
+    "description": "Get real-time weather updates.",
+    "size": 18,
+    "reviews": 720,
+    "ratingAvg": 4.0,
+    "downloads": 350000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 65 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 250 },
+      { "name": "5 star", "count": 250 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "MusicBeat",
+    "companyName": "SoundWave",
+    "id": 7,
+    "description": "Stream your favorite music.",
+    "size": 45,
+    "reviews": 2000,
+    "ratingAvg": 4.7,
+    "downloads": 1000000,
+    "ratings": [
+      { "name": "1 star", "count": 70 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 600 },
+      { "name": "5 star", "count": 1040 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "PhotoSnap",
+    "companyName": "PixLab",
+    "id": 8,
+    "description": "Edit and share photos easily.",
+    "size": 35,
+    "reviews": 1100,
+    "ratingAvg": 4.4,
+    "downloads": 600000,
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 160 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 410 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "GameZone",
+    "companyName": "FunPlay",
+    "id": 9,
+    "description": "Play exciting mobile games.",
+    "size": 60,
+    "reviews": 1800,
+    "ratingAvg": 4.6,
+    "downloads": 900000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 90 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 970 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "EduLearn",
+    "companyName": "LearnTech",
+    "id": 10,
+    "description": "Online courses and tutorials.",
+    "size": 55,
+    "reviews": 950,
+    "ratingAvg": 4.3,
+    "downloads": 400000,
+    "ratings": [
+      { "name": "1 star", "count": 40 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 400 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "ShopEasy",
+    "companyName": "RetailHub",
+    "id": 11,
+    "description": "Shop online with great deals.",
+    "size": 42,
+    "reviews": 1300,
+    "ratingAvg": 4.5,
+    "downloads": 750000,
+    "ratings": [
+      { "name": "1 star", "count": 55 },
+      { "name": "2 star", "count": 75 },
+      { "name": "3 star", "count": 170 },
+      { "name": "4 star", "count": 450 },
+      { "name": "5 star", "count": 550 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "MapFinder",
+    "companyName": "GeoTech",
+    "id": 12,
+    "description": "Navigation and maps app.",
+    "size": 38,
+    "reviews": 890,
+    "ratingAvg": 4.2,
+    "downloads": 500000,
+    "ratings": [
+      { "name": "1 star", "count": 35 },
+      { "name": "2 star", "count": 60 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 365 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "NewsDaily",
+    "companyName": "MediaCorp",
+    "id": 13,
+    "description": "Latest news updates worldwide.",
+    "size": 28,
+    "reviews": 760,
+    "ratingAvg": 4.1,
+    "downloads": 420000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 260 },
+      { "name": "5 star", "count": 300 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "FinancePro",
+    "companyName": "MoneyMatters",
+    "id": 14,
+    "description": "Manage your finances easily.",
+    "size": 32,
+    "reviews": 840,
+    "ratingAvg": 4.4,
+    "downloads": 380000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 55 },
+      { "name": "3 star", "count": 140 },
+      { "name": "4 star", "count": 300 },
+      { "name": "5 star", "count": 320 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "LanguagePlus",
+    "companyName": "LinguaTech",
+    "id": 15,
+    "description": "Learn new languages fast.",
+    "size": 27,
+    "reviews": 910,
+    "ratingAvg": 4.6,
+    "downloads": 600000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 120 },
+      { "name": "4 star", "count": 280 },
+      { "name": "5 star", "count": 430 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "VideoStream",
+    "companyName": "StreamHub",
+    "id": 16,
+    "description": "Watch movies and series.",
+    "size": 65,
+    "reviews": 2100,
+    "ratingAvg": 4.7,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 60 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 180 },
+      { "name": "4 star", "count": 500 },
+      { "name": "5 star", "count": 1280 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "SecureVault",
+    "companyName": "SafeTech",
+    "id": 17,
+    "description": "Secure your files and data.",
+    "size": 22,
+    "reviews": 540,
+    "ratingAvg": 4.3,
+    "downloads": 260000,
+    "ratings": [
+      { "name": "1 star", "count": 20 },
+      { "name": "2 star", "count": 40 },
+      { "name": "3 star", "count": 90 },
+      { "name": "4 star", "count": 180 },
+      { "name": "5 star", "count": 210 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "TaskManager",
+    "companyName": "WorkFlow Inc",
+    "id": 18,
+    "description": "Organize tasks efficiently.",
+    "size": 20,
+    "reviews": 670,
+    "ratingAvg": 4.2,
+    "downloads": 300000,
+    "ratings": [
+      { "name": "1 star", "count": 25 },
+      { "name": "2 star", "count": 45 },
+      { "name": "3 star", "count": 110 },
+      { "name": "4 star", "count": 240 },
+      { "name": "5 star", "count": 250 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "RecipeBook",
+    "companyName": "KitchenPro",
+    "id": 19,
+    "description": "Discover and save recipes.",
+    "size": 26,
+    "reviews": 430,
+    "ratingAvg": 4.1,
+    "downloads": 180000,
+    "ratings": [
+      { "name": "1 star", "count": 15 },
+      { "name": "2 star", "count": 30 },
+      { "name": "3 star", "count": 80 },
+      { "name": "4 star", "count": 150 },
+      { "name": "5 star", "count": 155 }
+    ]
+  },
+  {
+    "image": "https://images.unsplash.com/photo-1661160094555-a798a7df499f?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "CryptoWatch",
+    "companyName": "BlockTech",
+    "id": 20,
+    "description": "Track cryptocurrency prices.",
+    "size": 33,
+    "reviews": 780,
+    "ratingAvg": 4.4,
+    "downloads": 350000,
+    "ratings": [
+      { "name": "1 star", "count": 30 },
+      { "name": "2 star", "count": 50 },
+      { "name": "3 star", "count": 130 },
+      { "name": "4 star", "count": 270 },
+      { "name": "5 star", "count": 300 }
+    ]
+  }
+]
